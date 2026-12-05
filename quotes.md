@@ -6,6 +6,12 @@ description: All the quotes used on each issue of the OSINT eZine.
 
 
 
+_We humans tend to overestimate AI advances and underestimate the complexity of our own intelligence._&#x20;
+
+_\~Melanie Mitchell, American computer scientist._
+
+***
+
 _The greatest enemy of knowledge is not ignorance, it is the illusion of knowledge._
 
 _\~Daniel J. Boorstin, American historian._
